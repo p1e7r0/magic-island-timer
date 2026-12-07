@@ -127,3 +127,7 @@ swift test
 - `Sources/MagicIsland`: the app (panel over the notch, SwiftUI views, settings, shortcuts).
 - `Sources/IslandCommandLine`: the `island` command.
 - `bin/make-icon.swift`: redraws the app icon (`swift bin/make-icon.swift`).
+
+## License
+
+Released under the [MIT license](LICENSE).
